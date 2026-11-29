@@ -1,14 +1,27 @@
-# 小羊牧场 · Little Pasture
+[![小羊牧场 Little Pasture · 蜡笔和水彩画成的等距牧场](docs/cover.jpg)](https://wfcsilence.github.io/sheep-pasture/)
 
-**[▶ 在线看 · wfcsilence.github.io/sheep-pasture](https://wfcsilence.github.io/sheep-pasture/)**
+<p align="center">
+  <strong><a href="https://wfcsilence.github.io/sheep-pasture/">打开小羊牧场</a></strong>
+  · <a href="#打开">离线使用</a>
+  · <a href="CHANGELOG.md">迭代记录</a>
+  · <a href="https://github.com/wfcsilence/sheep-pasture/issues/new/choose">反馈</a>
+</p>
 
-一个用 Three.js 做的等距小牧场：草地是蜡笔 + 水彩的纸片平面，动物、树、云、风车、池塘都是立体的，带真实投影。
+一个用 Three.js 做的等距小牧场。草地像一张蜡笔和水彩画，立体的动物、树木、风车在纸面上投下阴影。可以看羊群自己散步，也可以点选动物、帮它找一处草地，或画个圈添一只新伙伴。
 
-![小羊牧场](preview.png)
+## 牧场画面
+
+[![小羊牧场运行界面，草地上散落着动物，河道与池塘连成一片](preview.png)](preview.png)
+
+- **在草地上点一只羊**。试试工具栏里的 Graze（吃草）和 Jump（跳跃），或点亮 Walk 后在草地上给它选个目的地。
+- **到池塘边看一会儿**。点鸭子看它潜水，点鱼看它浮上来绕圈，点水面带起水波。
+- **画一个闭合的圈**。画在草地会出现陆地动物，画在池塘会出现水鸟或鱼。滚轮和双指可缩放，双击复位。
 
 ## 打开
 
-直接双击 `index.html` 就能玩（纯静态，不需要构建、不需要联网，Three.js 在 `vendor/` 里）。想用本地服务器时，先安装 Node.js，然后在项目目录运行（按 Ctrl+C 可停止服务器）：
+下载或克隆整个仓库，解压后双击 `index.html` 即可离线玩。Three.js、贴图代码和声音都随项目提供。[下载 ZIP](https://github.com/wfcsilence/sheep-pasture/archive/refs/heads/main.zip)
+
+想通过本地服务器打开时，先安装 Node.js，再在项目目录运行下面的命令。按 Ctrl+C 可停止服务器。
 
 ```bash
 node serve.js        # http://127.0.0.1:8123
@@ -135,3 +148,7 @@ sounds/offline-audio.js  同一批素材的内嵌副本，双击打开时用
 
 - [wfcsilence](https://github.com/wfcsilence) —— 设计、模型、贴图、交互、音效选材
 - DeepSeek Harness —— 场景与动画实现、声音混音、文档与发布
+
+## 反馈
+
+欢迎反馈某种动物的动作、画圈或声音问题。请注明浏览器、设备和使用的是在线版还是离线版，并附上复现步骤。[打开反馈入口](https://github.com/wfcsilence/sheep-pasture/issues/new/choose)
